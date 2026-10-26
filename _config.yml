@@ -9,6 +9,7 @@
 # Basic Site Settings
 locale: "en-US"
 site_theme: "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+default_color_scheme: "dark" # Initial color scheme; the theme toggle can override it.
 title: "Jungyoon Kim"
 title_separator: "-"
 name: &name "Jungyoon Kim"
