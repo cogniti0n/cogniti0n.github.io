@@ -20,6 +20,11 @@ B.S. in Mathematical Sciences
 Research Experience
 ======
 
+**Optimization and Algorithms Laboratory**, Dept. of Mathematical Sciences, Seoul National University  
+Graduation Thesis  
+*Advisor: Dabeen Lee*  
+Sep 2026 -- present  
+
 **Graduate School of Data Science**, Seoul National University  
 Undergraduate Researcher  
 *Advisor: Min-hwan Oh*  
