@@ -11,7 +11,7 @@ tags:
 
 ## TL;DR
 
-We improve the lower bound of preference-based reinforcement learning (PbRL) from Lee *et al.* (2025) and establish minimax optimality when the ranking size $K$ stays constant.
+We improve the lower bound of preference-based reinforcement learning (PbRL) from Lee *et al.* (2025) and establish minimax optimality when the ranking size $K$ stays constant. You can find the full proof [here](/files/lower_bound_notes.pdf).
 
 ## Introduction
 
