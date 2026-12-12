@@ -100,7 +100,7 @@ D_{\mathrm{KL}}(P_\theta\|P_{\theta'})
 \right].
 $$
 
-Writing $\theta_s=\theta+s(\theta^\prime-\theta)$ and letting $p_{\theta_s}$ denote the categorical choice distribution over the remaining items, we have $g_j^{\prime\prime}(s)=\operatorname{Var}_{a \sim p_{\theta_s}}(u_a)$. Since
+Writing $\theta_s=\theta+s(\theta^\prime-\theta)$ and letting $p_{\theta_s}$ denote the categorical choice distribution over the remaining items, we have $g_j^{\prime\prime}(s)=\operatorname{Var}\_{a \sim p_{\theta_s}}(u_a)$. Since
 
 $$
 \frac{p_{\theta_s}(a)}{p_\theta(a)}
