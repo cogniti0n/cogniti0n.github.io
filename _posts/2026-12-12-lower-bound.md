@@ -6,7 +6,7 @@ excerpt: "A Tightened Lower Bound for Preference-Based Reinforcement Learning."
 categories:
   - blog
 tags:
-  - introduction
+  - lower-bounds
 ---
 
 ## TL;DR
