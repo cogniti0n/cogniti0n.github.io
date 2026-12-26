@@ -3,8 +3,6 @@ title: "How Much Information Is in a Ranking?"
 date: 2026-12-12
 permalink: /posts/2026/12/pbrl-lower-bound/
 description: "A Tightened Lower Bound for Preference-Based Reinforcement Learning."
-categories:
-  - blog
 tags:
   - lower-bounds
 ---
