@@ -1,0 +1,9 @@
+# Shown in this order on the about page.
+# All supported keys: https://github.com/george-gca/jekyll-socials
+email: cognition@snu.ac.kr
+github_username: cogniti0n
+x_username: jykim0703
+# scholar_userid: # Google Scholar ID (the `user=` part of your profile URL)
+# orcid_id:
+# linkedin_username:
+rss_icon: true

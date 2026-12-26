@@ -1,0 +1,4 @@
+# Badge link/color for each `abbr` used in _bibliography/papers.bib
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
