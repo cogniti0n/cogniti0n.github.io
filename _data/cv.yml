@@ -1,0 +1,48 @@
+# Rendered at /cv/. Dates are written "YYYY.MM" so that the month is displayed;
+# with "YYYY-MM" the page shows only the year.
+cv:
+  name: Jungyoon Kim
+  email: cognition@snu.ac.kr
+  address:
+    city: Seoul
+    region: South Korea
+
+  sections:
+    Education:
+      - institution: Seoul National University
+        studyType: B.S. in Electrical and Computer Engineering
+        location: Seoul, South Korea
+        start_date: "2024"
+        end_date: Present
+
+      - institution: Seoul National University
+        studyType: B.S. in Mathematical Sciences
+        location: Seoul, South Korea
+        start_date: "2024"
+        end_date: Present
+
+    Experience:
+      - company: Optimization and Algorithms Laboratory, Dept. of Mathematical Sciences, Seoul National University
+        position: Graduation Thesis
+        summary: "Advisor: Dabeen Lee"
+        start_date: "2026.09"
+        end_date: Present
+
+      - company: Graduate School of Data Science, Seoul National University
+        position: Undergraduate Researcher
+        summary: "Advisor: Min-hwan Oh"
+        start_date: "2026.06"
+        end_date: Present
+
+      - company: Intelligent Wave Systems Laboratory, Dept. of ECE, Seoul National University
+        position: Undergraduate Researcher
+        summary: "Advisor: Sunkyu Yu"
+        start_date: "2024.07"
+        end_date: "2026.05"
+
+    Publications:
+      - title: Task-specific programming of chaos in neural circuits
+        publisher: arXiv preprint arXiv:2605.19465
+        date: "2026-05-19"
+        url: https://arxiv.org/abs/2605.19465
+        summary: "**Jungyoon Kim**\\*, Kyuho Kim\\*, Kunwoo Park, Namkyoo Park, Sunkyu Yu (\\* equal contribution)"

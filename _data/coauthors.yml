@@ -1,0 +1,4 @@
+# Links co-author names on the publications page. Keys are lowercase last names.
+"yu":
+  - firstname: ["Sunkyu", "S."]
+    url: https://waves.snu.ac.kr/
