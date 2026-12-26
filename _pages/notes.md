@@ -18,3 +18,11 @@ redirect_from:
 #### deep learning theory
 
 [Some Notes on Neural Network Approximation Theorems](/files/nn_approximation_fixed.pdf), from Prof. Youngjoon Hong's graduate lectures
+
+#### misc. math topics
+
+[Bourgain's Embedding Theorem](/files/embedding.pdf)
+
+[Ergodic Theory](/files/ergodic.pdf)
+
+[The Isoperimetric Inequality](/files/isoperimetric.pdf)
