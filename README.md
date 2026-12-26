@@ -8,13 +8,21 @@ Personal homepage of Jungyoon Kim, built with [al-folio](https://github.com/alsh
 | ------------------------------ | -------------------------------------------------------- |
 | Bio and photo                  | `_pages/about.md`, `assets/img/prof_pic.jpg`             |
 | Publications                   | `_bibliography/papers.bib`                               |
+| Notes                          | `_pages/notes.md`, `files/`                              |
 | CV                             | `_data/cv.yml`                                           |
 | Email and social links         | `_data/socials.yml`                                      |
 | Co-author links, venue badges  | `_data/coauthors.yml`, `_data/venues.yml`                |
 | Site title, features, metadata | `_config.yml`                                            |
-| PDFs linked from posts         | `files/`                                                 |
 
-**New blog post:** add `_posts/YYYY-MM-DD-name.md` with `title`, `date`, `description` and `tags`. Without a `permalink`, it is published at `/blog/YYYY/name/`.
+**New note:** put the PDF in `files/` and add a line under a topic in `_pages/notes.md`:
+
+```markdown
+#### topic
+
+[Title of the note](/files/my_note.pdf)
+```
+
+**Web version of a note:** add `_posts/YYYY-MM-DD-name.md` with `title`, `date`, `description` and `permalink`, then link to that address from `_pages/notes.md`.
 
 **News on the front page:** add files to `_news/` and set `announcements.enabled: true` in `_pages/about.md`.
 

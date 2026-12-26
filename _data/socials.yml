@@ -6,4 +6,4 @@ x_username: jykim0703
 # scholar_userid: # Google Scholar ID (the `user=` part of your profile URL)
 # orcid_id:
 # linkedin_username:
-rss_icon: true
+# rss_icon: true # the feed only covers _posts/, not the PDFs on the notes page
